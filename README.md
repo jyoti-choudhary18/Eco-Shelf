@@ -27,12 +27,6 @@ The core of EcoShelf AI relies on two calculated metrics:
 - **Visualization:** Plotly Express
 ---
 
-## 📦 Installation & Setup
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/ecoshelf-ai.git
-   cd ecoshelf-ai
 ## 📂 Project Structure
 ```text
 Eco-Shelf/
